@@ -33,3 +33,14 @@ python fhir_converter.py
  ・Patient (基本情報)
  ・Observation (身長、体重、BMI、血圧、HbA1c、喫煙歴等の各種健診結果)
 各Observationには、該当するLOINCコードおよびJLAC10コードがマッピングされています。
+
+### 3. 次世代医療基盤法準拠の匿名化エンジン
+生成したダミーデータに対し、k-匿名性（k=5）およびl-多様性（l=2）の検証・加工を行います。
+
+```bash
+python anonymize_medical_data.py
+```
+
+### 出力仕様 
+処理内容: 年齢層・郵便番号等の準識別子によるグループ化、k-匿名性/l-多様性の判定、非準拠レコードのサプレッション（削除）。
+出力: anonymized_medical_data.csv および処理結果のサマリーである anonymization_report.json が生成されます。

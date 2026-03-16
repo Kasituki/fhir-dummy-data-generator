@@ -1,0 +1,8 @@
+{
+  "stats": {
+    "input_records": 5000,
+    "output_records": 1544,
+    "suppressed_records": 3456,
+    "suppression_rate": "69.12%"
+  }
+}

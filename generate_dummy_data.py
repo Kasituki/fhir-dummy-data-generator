@@ -14,7 +14,7 @@ from datetime import date, timedelta
 # ── 定数定義 ─────────────────────────────────────────────────────────────
 
 RANDOM_SEED = 42
-NUM_RECORDS = 100
+NUM_RECORDS = 5000
 OUTPUT_CSV  = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dummy_medical_data.csv")
 
 random.seed(RANDOM_SEED)
