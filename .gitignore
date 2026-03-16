@@ -1,0 +1,10 @@
+# 生成されたダミーデータ（個人情報に見える形式のため除外）
+fhir_bundles/*
+!fhir_bundles/P00001.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/

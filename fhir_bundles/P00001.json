@@ -1,0 +1,779 @@
+{
+  "resourceType": "Bundle",
+  "id": "checkup-bundle-20240131-P00001",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/eClinicalSummary/StructureDefinition/JP_Bundle_eClinicalSummary"
+    ]
+  },
+  "type": "collection",
+  "timestamp": "2024-01-31T00:00:00+09:00",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:patient-P00001",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "P00001",
+        "meta": {
+          "profile": [
+            "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Patient"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "urn:oid:1.2.392.100495.20.3.51.134567890",
+            "value": "P00001"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1951-02-14"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-height-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-height-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "9N006000000000001",
+              "display": "身長"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 166.9,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-weight-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-weight-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "9N010000000000001",
+              "display": "体重"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 82.0,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-bmi-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-bmi-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI)"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 29.4,
+          "unit": "kg/m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg/m2"
+        },
+        "derivedFrom": [
+          {
+            "reference": "urn:uuid:obs-height-P00001"
+          },
+          {
+            "reference": "urn:uuid:obs-weight-P00001"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-waist-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-waist-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "56086-2",
+              "display": "Waist Circumference at umbilicus"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "9N016000000000001",
+              "display": "腹囲"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 88.6,
+          "unit": "cm",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-sbp-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-sbp-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8480-6",
+              "display": "Systolic blood pressure"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "2B200000001930101",
+              "display": "収縮期血圧"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 123.0,
+          "unit": "mmHg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-dbp-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-dbp-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Diastolic blood pressure"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "2B220000001930101",
+              "display": "拡張期血圧"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 67.0,
+          "unit": "mmHg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-hdl-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-hdl-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2085-9",
+              "display": "Cholesterol in HDL"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "3F076000001930101",
+              "display": "HDLコレステロール"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 42.0,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-ldl-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-ldl-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "13457-7",
+              "display": "Cholesterol in LDL"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "3F070000001930101",
+              "display": "LDLコレステロール"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 127.0,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-tg-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-tg-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2571-8",
+              "display": "Triglyceride"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "3F015000001930101",
+              "display": "中性脂肪"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 198.0,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-ast-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-ast-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1920-8",
+              "display": "Aspartate aminotransferase"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "3B045000001930101",
+              "display": "AST(GOT)"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 25.0,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-alt-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-alt-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1742-6",
+              "display": "Alanine aminotransferase"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "3B090000001930101",
+              "display": "ALT(GPT)"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 23.0,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-ggt-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-ggt-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2324-2",
+              "display": "Gamma glutamyl transferase"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "3B070000001930101",
+              "display": "γ-GTP"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 50.0,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-fbg-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-fbg-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1558-6",
+              "display": "Fasting glucose"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "3D010000001930101",
+              "display": "空腹時血糖"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 69.0,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-hba1c-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-hba1c-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "59261-8",
+              "display": "Hemoglobin A1c/Hemoglobin.total"
+            },
+            {
+              "system": "http://jpfhir.jp/fhir/Common/CodeSystem/JP_JLAC10_VS",
+              "code": "3D010000001930101",
+              "display": "HbA1c(NGSP)"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueQuantity": {
+          "value": 5.4,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 4.6,
+              "unit": "%"
+            },
+            "high": {
+              "value": 6.2,
+              "unit": "%"
+            },
+            "text": "基準値 4.6-6.2%"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-urine-sugar-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-urine-sugar-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "5792-7",
+              "display": "Glucose [Mass/volume] in Urine by Test strip"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "260364009",
+              "display": "陽性(++)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-urine-protein-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-urine-protein-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "5804-0",
+              "display": "Protein [Mass/volume] in Urine by Test strip"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "260385009",
+              "display": "陰性(-)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:obs-smoking-P00001",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-smoking-P00001",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "social-history"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "72166-2",
+              "display": "Tobacco smoking status"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-P00001"
+        },
+        "effectiveDateTime": "2024-01-31",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "77176002",
+              "display": "Smoker"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
